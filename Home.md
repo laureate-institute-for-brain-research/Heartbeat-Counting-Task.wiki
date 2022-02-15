@@ -1,7 +1,4 @@
-# Welcome to the Heartbeat-Counting-Task wiki!
-
-
-# Hariri Task Wiki
+# Heartbeat-Counting-Task Wiki
 
 # Table of Contents:
 - [Hardware](#Hardware)
