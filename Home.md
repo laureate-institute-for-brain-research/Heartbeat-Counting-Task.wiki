@@ -22,6 +22,8 @@
 This tasks uses parallel port to send event codes to an an acquisition device like BIOPAC.
 However, the package needs to verify the location of where this DLL file is located.
 
+*If you don't have a parallel port, ignore this step*
+
 1. Locate the path of the downloaded repo e.g. `C:\Users\username\Downloads\Heartbeat-Counting-Task-main`
 2. Edit line 52 in the **StimToolLib.py** file so that the location points to the *inputx64.dll* file
 
