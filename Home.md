@@ -22,12 +22,12 @@
 This tasks uses parallel port to send event codes to an an acquisition device like BIOPAC.
 However, the package needs to verify the location of where this DLL file is located.
 
-1. Locate the path of the downloaded repo e.g. `C:\Users\usename\Downloads\Heartbeat-Counting-Task-main`
+1. Locate the path of the downloaded repo e.g. `C:\Users\username\Downloads\Heartbeat-Counting-Task-main`
 2. Edit line 52 in the **StimToolLib.py** file so that the location points to the *inputx64.dll* file
 
    Example: Line 52 would be:
 ```
-parallel_writer = ctypes.windll.LoadLibrary('C:\Users\usename\Downloads\Heartbeat-Counting-Task-main\inpoutx64.dll')
+parallel_writer = ctypes.windll.LoadLibrary('C:\Users\username\Downloads\Heartbeat-Counting-Task-main\inpoutx64.dll')
 ```
 **Be sure to edit the path to YOUR correct path location**
 
