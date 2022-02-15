@@ -41,7 +41,7 @@ parallel_writer = ctypes.windll.LoadLibrary('C:\Users\usename\Downloads\Heartbea
    - Experiment Order - *study-ONLYHC.TL*
 
 ## Data Location
-Default data location will be in the `C:\ TaskData\` folder.
+Default data location will be in the `C:\TaskData\` folder.
 You may also change this location by setting the **output_dir** configuration in each of the corresponding study-ONLYHC.PARAMS file.
 
 ## Help
