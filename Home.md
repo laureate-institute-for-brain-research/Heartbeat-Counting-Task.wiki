@@ -23,7 +23,7 @@ This tasks uses parallel port to send event codes to an an acquisition device li
 However, the package needs to verify the location of where this DLL file is located.
 
 *If you don't have a parallel port, ignore this step*
-1. Edit the **study-ONLYHC.params** file and edit the signal_parallel line to this: `signal_parallel True` 
+1. Enable parallel port by editing the **study-ONLYHC.params** file and edit the signal_parallel line to this: `signal_parallel True` 
 1. Locate the path of the downloaded repo e.g. `C:\Users\username\Downloads\Heartbeat-Counting-Task-main`
 2. Edit line 52 in the **StimToolLib.py** file so that the location points to the *inputx64.dll* file
 
